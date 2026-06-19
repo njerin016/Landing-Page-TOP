@@ -1,0 +1,155 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+}
+
+.header {
+    background-color: #1f2937;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 150px;
+    padding-top: 10px;
+    padding-right: 150px;
+}
+
+.hero {
+    background-color: #1f2937;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 150px;
+    padding-right: 150px;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.information {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    gap: 150px;
+    margin-bottom: 100px;
+}
+
+.quote {
+    background-color: #e5e7eb;
+    padding-bottom: 50px;
+}
+
+.call-to-action {
+    background-color: #3882f6;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 25px;
+    padding-left: 100px;
+    padding-bottom: 25px;
+    padding-right: 100px;
+    color: white;
+    align-items: center;
+    margin-left: 300px;
+    margin-right: 300px;
+    border-radius: 8px;
+}
+
+.footer {
+    background-color: #1f2937;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    padding: 30px;
+}
+
+.hero-text {
+    font-size: 48px;
+    font-weight: 900;
+    color: #f9faf8;
+    display: flex;
+    max-width: 600px;
+    flex-wrap: wrap;
+}
+
+.hero-description, a {
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+a {
+  text-decoration: none;
+  
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.header-logo {
+    font-size: 24px;
+    color: #f9faf8;
+}
+
+.hero .left button {
+    color: white;
+    background-color: #3882f6;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.quote-text {
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 300;
+    text-align: center;
+    padding-top: 70px;
+}
+
+.quote-text2 {
+    font-weight: 900;
+    padding-left: 1150px;
+    margin-top: 10px;
+}
+
+.info-head {
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 900;
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.info {
+    max-width: 200px;
+}
+
+.text {
+    text-align: center;
+    margin-top: 5px;
+    margin-bottom: 3px;
+}
+
+.text2 {
+    text-align: center;
+}
+
+.right-call button {
+    border-color: white;
+    color: white;
+    background-color: #3882f6;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.left-call .call-text {
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
